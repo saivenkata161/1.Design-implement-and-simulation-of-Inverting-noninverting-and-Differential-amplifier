@@ -94,29 +94,23 @@ Choose R1 = 1kΩ, Rf=10kΩ
 <img width="1681" height="1653" alt="image" src="https://github.com/user-attachments/assets/29c3e64b-7bda-4cfd-b503-653cf5cb0d20" />
 
 
-
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
 <img width="1733" height="954" alt="image" src="https://github.com/user-attachments/assets/f22133ea-8e0c-40ec-9c16-95e8e4b71cfc" />
 
 
   **MODEL GRAPH:**
-
 <img width="1889" height="2267" alt="image" src="https://github.com/user-attachments/assets/0ba3c748-9fdb-41bc-8d77-08a18f26adda" />
-
 
   **TABULATION:**
 <img width="2026" height="1107" alt="image" src="https://github.com/user-attachments/assets/772b9f92-4e6b-483c-b808-a423a7f4a60d" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
-
 <img width="1756" height="855" alt="image" src="https://github.com/user-attachments/assets/f1f5eef0-e75c-4d42-b4fe-57d9a840cec1" />
 
   **MODEL GRAPH:**
-
 <img width="899" height="975" alt="image" src="https://github.com/user-attachments/assets/e6dca48a-1093-4d3e-b5d4-056bbf6b8c08" />
-
 
   **TABULATION:**
 <img width="1587" height="873" alt="image" src="https://github.com/user-attachments/assets/5609eae7-4d8f-4f22-aebe-7c2b2a12e8d8" />
@@ -130,9 +124,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
  
-
-  
-**RESULT:**
+ **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
 
 
