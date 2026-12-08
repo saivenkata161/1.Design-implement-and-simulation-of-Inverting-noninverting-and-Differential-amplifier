@@ -73,36 +73,48 @@ Choose R1 = 1kΩ, Rf=10kΩ
 7.	Plot the graph of the input wave versus output wave for any one practical case.
  
 **PIN DIAGRAM:**
+<img width="1080" height="552" alt="image" src="https://github.com/user-attachments/assets/b4d267a3-569b-479c-8f08-b7195e67f182" />
 
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1648" height="1124" alt="image" src="https://github.com/user-attachments/assets/f807a68f-4055-47bb-b250-e44f04df7e22" />
 
 
   **MODEL GRAPH:**
+<img width="1681" height="1653" alt="image" src="https://github.com/user-attachments/assets/9e2852eb-6e32-4833-a6cc-bab3df3a9e35" />
+
 
 
   **TABULATION:**
- 
+ <img width="1889" height="2267" alt="image" src="https://github.com/user-attachments/assets/e9300463-e079-48ed-930e-2e5c01170914" />
 
-**MODEL CALCULATION:**
+**CALCULATION**
+<img width="1889" height="2267" alt="image" src="https://github.com/user-attachments/assets/d17d1f06-3d7c-437e-9926-986e62357154" />
+
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1733" height="954" alt="image" src="https://github.com/user-attachments/assets/f22133ea-8e0c-40ec-9c16-95e8e4b71cfc" />
 
 
   **MODEL GRAPH:**
+<img width="1629" height="2560" alt="image" src="https://github.com/user-attachments/assets/f6c327fb-a759-44eb-8742-8df0bfa0b13d" />
 
 
   **TABULATION:**
+<img width="2026" height="1107" alt="image" src="https://github.com/user-attachments/assets/772b9f92-4e6b-483c-b808-a423a7f4a60d" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
 
+<img width="1756" height="855" alt="image" src="https://github.com/user-attachments/assets/f1f5eef0-e75c-4d42-b4fe-57d9a840cec1" />
 
   **MODEL GRAPH:**
 
 
+
   **TABULATION:**
+<img width="1587" height="873" alt="image" src="https://github.com/user-attachments/assets/5609eae7-4d8f-4f22-aebe-7c2b2a12e8d8" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -113,12 +125,12 @@ Choose R1 = 1kΩ, Rf=10kΩ
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
  
-  **LT SPICE**
-  **CIRCUIT and Waveform**
-  
 
+  
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
+
+
  
 
 
