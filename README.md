@@ -111,6 +111,7 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
   **MODEL GRAPH:**
 
+<img width="899" height="975" alt="image" src="https://github.com/user-attachments/assets/e6dca48a-1093-4d3e-b5d4-056bbf6b8c08" />
 
 
   **TABULATION:**
