@@ -143,3 +143,11 @@ Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and s
 
 
 
+
+
+
+
+
+
+
+
