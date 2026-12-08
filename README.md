@@ -81,12 +81,14 @@ Choose R1 = 1kΩ, Rf=10kΩ
 
 
   **MODEL GRAPH:**
-<img width="1681" height="1653" alt="image" src="https://github.com/user-attachments/assets/9e2852eb-6e32-4833-a6cc-bab3df3a9e35" />
+
+<img width="1889" height="2267" alt="image" src="https://github.com/user-attachments/assets/0c7ac772-805f-494e-89ea-82b7dc742eec" />
 
 
 
   **TABULATION:**
- <img width="1889" height="2267" alt="image" src="https://github.com/user-attachments/assets/e9300463-e079-48ed-930e-2e5c01170914" />
+ <img width="1688" height="855" alt="image" src="https://github.com/user-attachments/assets/32fae6dc-c32d-4a16-a940-8b7b80af1bbe" />
+
 
 **CALCULATION**
 <img width="1681" height="1653" alt="image" src="https://github.com/user-attachments/assets/29c3e64b-7bda-4cfd-b503-653cf5cb0d20" />
