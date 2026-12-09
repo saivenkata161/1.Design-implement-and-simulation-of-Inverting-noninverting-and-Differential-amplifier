@@ -123,7 +123,13 @@ Choose R1 = 1kΩ, Rf=10kΩ
 •	Save the file by giving file name.
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
- 
+
+**LT SPICE WAVEFORM**
+
+<img width="987" height="1280" alt="image" src="https://github.com/user-attachments/assets/8597d3a9-adad-4ebc-8294-4ec53230b3d3" />
+<img width="656" height="868" alt="image" src="https://github.com/user-attachments/assets/81fd6761-4138-4678-9abc-7b488e096986" />
+<img width="612" height="768" alt="image" src="https://github.com/user-attachments/assets/0e4ef621-f247-4979-9600-f9fe7379f8cb" />
+
  **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
 
